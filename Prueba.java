@@ -6,6 +6,6 @@ public class Prueba {
         }
 
         String mensaje = args[0];
-        System.out.println("Mensaje recibido: " + mensaje);
+        System.out.println("Mensaje recibido pu...: " + mensaje);
     }
 }
